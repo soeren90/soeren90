@@ -1,6 +1,6 @@
 ### Hi, I'm Sören 👋
 
-I bring AI to where the work happens. I work in SaaS companies as the person colleagues come to for AI: I take processes apart, build agents for the parts worth automating, and teach teams to build their own. I also co-founded **PEPE SPLITS**, a royalty-accounting SaaS for the music industry, where I'm managing director. Tickets, test plans, content and most of the day-to-day run through agents I built myself: an agent team drafts a week of social posts, and nothing goes out until I approve it.
+I bring AI to where the work happens. I work in SaaS companies as the person colleagues come to for AI: I take processes apart, build agents for the parts worth automating, and teach teams to build their own. I also co-founded **PEPE SPLITS**, a royalty-accounting SaaS for the music industry, where I'm managing director. Tickets, test plans, content and most of the day-to-day run through agents I built myself: [an agent team](https://github.com/soeren90/larry/blob/main/docs/content-pipeline.md) drafts a week of social posts, and nothing goes out until I approve it.
 
 I'm not an engineer. Everything below was built by someone who knows the business, in close sparring with AI and with engineering where it mattered.
 
@@ -26,6 +26,9 @@ Ran product management around the clock: turned a chat message, a voice note or 
 
 #### 🎩 [larry](https://github.com/soeren90/larry): how I design multi-agent systems
 A conductor agent delegating to narrow specialists, backed by a Markdown memory vault, scheduled automations and a human-gated learning loop.
+
+#### 📣 [content-pipeline](https://github.com/soeren90/larry/blob/main/docs/content-pipeline.md): an AI marketing team for PEPE SPLITS
+A small agent team plans, writes, designs and schedules a week of posts for Instagram and LinkedIn, in one brand voice read from the shared brain. Carousels and videos render from code templates with the real brand assets. Nothing goes out until a human approves it, and every correction becomes a rule the next week inherits.
 
 #### 🎵 [song-finance](https://github.com/soeren90/song-finance): a prototype that reached production
 An AI-built Python model for valuing songs and catalogues. I built it to prove the idea; an engineering team then rebuilt it for production.
