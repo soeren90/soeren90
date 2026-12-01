@@ -8,7 +8,8 @@ I'm not an engineer. Everything below was built by someone who knows the busines
 - **Enable, don't gatekeep.** Two internal AI workshops later, my commercial team builds its own agents and subagents. The goal is fewer requests landing on my desk, not more.
 - **Safe by default.** Agents draft, humans send. No customer data leaves the company, untrusted input is treated as data and never as instructions, and anything important needs an approval.
 - **Scripts before models.** If a routine can run as a plain script, it does. One model call where judgement is needed, code for the rest.
-- **Prove it, then hand it over.** Prototype fast with AI, show it's worth real engineering, then build it to last together.
+- **Prove it, then hand it over.** Prototype fast with AI, show it's worth real engineering, then build it to last together. One example: a bulk import built with engineering, fed by files my agents prepare, cut the time to set up projects by 90%.
+- **Measure, don't assume.** Agents are checked against what people actually did: the drafted reply against the mail that was sent, the suggestion against the choice that was made. Improvements come out of [that comparison](https://github.com/soeren90/larry/blob/main/docs/the-learning-loop.md), and a human approves each one.
 
 **Current stack**
 - **Claude Code is the engine.** Agents, skills, scripts and automations are built and run there. The files live in [shared-brain](https://github.com/soeren90/shared-brain); the multi-agent design is [larry](https://github.com/soeren90/larry).
