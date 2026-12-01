@@ -12,7 +12,7 @@ I'm not an engineer. Everything below was built by someone who knows the busines
 
 **Current stack**
 - **Claude Code is the engine.** Agents, skills, scripts and automations are built and run there. The files live in [shared-brain](https://github.com/soeren90/shared-brain); the multi-agent design is [larry](https://github.com/soeren90/larry).
-- **OpenBot is the everyday interface.** A local chat front end on top of that engine, for me and for colleagues who would rather not work in a terminal.
+- **OpenBot is the team interface.** Everyday assistance on top of that engine, modelled on the Grok assistant because that pattern works well day to day, but running on a local machine.
 - **Grok is the assistant on my phone.** Quick requests on the go, handed to the right agent. It drafts, I decide.
 - **Sensitive data stays local.** Gemma 4 via Ollama on my MacBook, wrapped in scripts and a curated context so a small local model works reliably, including a local second check of its own results. General work goes to cloud models.
 
