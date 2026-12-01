@@ -10,6 +10,11 @@ I'm not an engineer. Everything below was built by someone who knows the busines
 - **Scripts before models.** If a routine can run as a plain script, it does. One model call where judgement is needed, code for the rest.
 - **Prove it, then hand it over.** Prototype fast with AI, show it's worth real engineering, then build it to last together.
 
+**Current stack**
+- **Claude Code is the workshop.** I use it to build and maintain agents, skills, scripts and automations. Those files are the store [shared-brain](https://github.com/soeren90/shared-brain) shows; the multi-agent design is [larry](https://github.com/soeren90/larry).
+- **OpenBot is the employee.** An always-on agent that runs the work built in the workshop. [hermes-agent](https://github.com/soeren90/hermes-agent) is the public write-up of that always-on role: narrow on purpose, it drafts, I decide.
+- **Sensitive data stays local.** Gemma 4 via Ollama on my MacBook, wrapped in scripts and a curated context so a small local model works reliably. General work goes to cloud models.
+
 ---
 
 #### 🧠 [shared-brain](https://github.com/soeren90/shared-brain): one brain, many bodies
