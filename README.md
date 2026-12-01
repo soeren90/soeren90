@@ -1,6 +1,6 @@
 ### Hi, I'm Sören 👋
 
-I bring AI to where the work happens. By day I'm a Key Account Manager in the commercial team of a B2B SaaS company and the person colleagues come to for AI: I take processes apart, build agents for the parts worth automating, and teach the team to build their own. On the side I co-founded **PEPE SPLITS**, a royalty-accounting SaaS for the music industry, where I'm managing director and product lead. Tickets, test plans, content and most of the day-to-day run through agents I built myself: an agent team drafts a week of social posts, and nothing goes out until I approve it.
+I bring AI to where the work happens. I work in SaaS companies as the person colleagues come to for AI: I take processes apart, build agents for the parts worth automating, and teach teams to build their own. I also co-founded **PEPE SPLITS**, a royalty-accounting SaaS for the music industry. Tickets, test plans, content and most of the day-to-day run through agents I built myself: an agent team drafts a week of social posts, and nothing goes out until I approve it.
 
 I'm not an engineer. Everything below was built by someone who knows the business, in close sparring with AI and with engineering where it mattered.
 
