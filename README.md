@@ -11,9 +11,10 @@ I'm not an engineer. Everything below was built by someone who knows the busines
 - **Prove it, then hand it over.** Prototype fast with AI, show it's worth real engineering, then build it to last together.
 
 **Current stack**
-- **Claude Code is the workshop.** I use it to build and maintain agents, skills, scripts and automations. Those files are the store [shared-brain](https://github.com/soeren90/shared-brain) shows; the multi-agent design is [larry](https://github.com/soeren90/larry).
-- **OpenBot is the employee.** An always-on agent that runs the work built in the workshop. [hermes-agent](https://github.com/soeren90/hermes-agent) is the public write-up of that always-on role: narrow on purpose, it drafts, I decide.
-- **Sensitive data stays local.** Gemma 4 via Ollama on my MacBook, wrapped in scripts and a curated context so a small local model works reliably. General work goes to cloud models.
+- **Claude Code is the engine.** Agents, skills, scripts and automations are built and run there. The files live in [shared-brain](https://github.com/soeren90/shared-brain); the multi-agent design is [larry](https://github.com/soeren90/larry).
+- **OpenBot is the everyday interface.** A local chat front end on top of that engine, for me and for colleagues who would rather not work in a terminal.
+- **Grok is the assistant on my phone.** Quick requests on the go, handed to the right agent. It drafts, I decide.
+- **Sensitive data stays local.** Gemma 4 via Ollama on my MacBook, wrapped in scripts and a curated context so a small local model works reliably, including a local second check of its own results. General work goes to cloud models.
 
 ---
 
