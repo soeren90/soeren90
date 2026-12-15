@@ -10,12 +10,31 @@ I'm not an engineer. Everything below was built by someone who knows the busines
 - **Scripts before models.** If a routine can run as a plain script, it does. One model call where judgement is needed, code for the rest.
 - **Prove it, then hand it over.** Prototype fast with AI, show it's worth real engineering, then build it to last together. One example: a bulk import built with engineering, fed by files my agents prepare, cut the time to set up projects by 90%.
 - **Measure, don't assume.** Agents are checked against what people actually did: the drafted reply against the mail that was sent, the suggestion against the choice that was made. Improvements come out of [that comparison](https://github.com/soeren90/larry/blob/main/docs/the-learning-loop.md), and a human approves each one.
+- **Team rollout.** For the teams I work with, I designed the secure-by-default setup colleagues use to connect their own AI assistants to company systems:
+  - **OS-level sandbox** (macOS/Linux) with a strict network allowlist: shell commands can only reach approved domains, and fail closed if the sandbox is unavailable. Windows gets an equivalent permission-based fallback.
+  - **Hard permission rules, not just prompts.** Destructive and sensitive tool operations are denied outright, every other write requires confirmation, only reads are pre-approved. Bypass mode is disabled.
+  - **Verified, not assumed.** Each setup ends with a proof test that tries to break the rules. Several config pitfalls only surfaced this way and were fixed before rollout.
 
 **Current stack**
 - **Claude Code is the engine.** Agents, skills, scripts and automations are built and run there. The files live in [shared-brain](https://github.com/soeren90/shared-brain); the multi-agent design is [larry](https://github.com/soeren90/larry).
 - **OpenBot is the team interface.** Everyday assistance on top of that engine, modelled on the Grok assistant because that pattern works well day to day, but running on a local machine.
 - **Grok is the assistant on my phone.** Quick requests on the go, handed to the right agent. It drafts, I decide.
 - **Sensitive data stays local.** Gemma 4 via Ollama on my MacBook, wrapped in scripts and a curated context so a small local model works reliably, including a local second check of its own results. General work goes to cloud models.
+
+**Security model**
+
+The multi-agent systems I build (an orchestrator, a dozen or more specialised sub-agents, dozens of scheduled tasks) work against production business systems. Security is designed in, not bolted on. The threat model is aligned with the OWASP Top 10 for Agentic Applications, with prompt injection (ASI01) treated as the primary risk.
+- **Untrusted content is data, never instructions.** Email, chat, tickets, documents, web pages, and instructions shipped by tool servers are evaluated, never executed. Suspicious content is flagged to the human with its source.
+- **Human-in-the-loop by default.** Anything customer-facing is produced as a draft. Agents never send, post or publish on their own.
+- **Read-first, least privilege.** Each agent gets only the tools its job needs; most are strictly read-only. Every write to a production system needs explicit, per-case approval, not per session.
+- **Narrow, explicit exceptions.** Where automation acts autonomously, the scope is whitelisted down to a single action type, never bulk.
+- **Staged rollout.** New automations are built in a test environment and deployed to production disabled until reviewed.
+- **Guardrails at the harness level.** Dangerous shell operations are blocked by configuration, not just by prompting.
+- **Supply-chain awareness.** Every installed plugin, skill and extension is fingerprinted. Changes show up as diffs and get reviewed. Components that made unexpected outbound connections were removed.
+- **Continuous review.** A weekly security-radar agent scans security news and proposes hardening steps. It can suggest, never change the setup itself.
+- **No secrets in memory.** Credentials and payment data never enter the agents' knowledge base. Data and logs stay out of version control.
+
+How the lethal trifecta is broken structurally: [shared-brain › Security by design](https://github.com/soeren90/shared-brain/blob/main/ARCHITECTURE.md#4-security-by-design).
 
 ---
 
